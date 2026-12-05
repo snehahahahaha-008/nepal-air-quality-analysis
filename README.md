@@ -1,5 +1,10 @@
 # Nepal Air Quality Analysis & 24-Hour PM2.5 Forecasting
 
+## Live Dashboard
+**Open the Interactive Streamlit Dashboard: 
+(https://nepal-air-quality-analysis.streamlit.app/)**
+
+
 An end-to-end data analytics and machine learning project analyzing air pollution (`PM2.5` and `PM10`) and weather conditions across four cities in Nepal (**Kathmandu, Pokhara, Butwal, and Dharan**), along with a 24-hour-ahead PM2.5 forecasting model presented in an interactive **Streamlit** dashboard.
 
 > **Data Note:** Air quality (`PM2.5`, `PM10`) and weather data are sourced from Open-Meteo APIs and represent **modelled atmospheric estimates** rather than physical ground-station measurements.
