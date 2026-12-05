@@ -1,0 +1,10 @@
+{
+  "split_date": "2026-01-01",
+  "train_rows": 105120,
+  "test_rows": 31488,
+  "baseline_mae": 10.16,
+  "baseline_rmse": 14.51,
+  "xgb_mae": 9.42,
+  "xgb_rmse": 13.39,
+  "beats_baseline": true
+}
